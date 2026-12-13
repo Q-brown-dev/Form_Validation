@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <section class="contact-section">
+
+        <section class="contact-container">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or feedback , feel free to reach out to us.</p>
+
+            <div class="contact-wrapper">
+                <form id="profileFrom" class="contact-form">
+                    <label>Name:
+                        <input type="text" name="" id="name" required>
+                    </label>
+
+                    <label>Email:
+                        <input type="email" name="" id="email" required>
+                    </label>
+
+                    <label>Bio
+                        <textarea name="" id="bio" required></textarea>
+                    </label>
+
+                    <label>Skills:
+                        <textarea name="" id="skills"></textarea>
+                    </label>
+
+                    <button type="submit" onclick="saveProfileForm()">Save Profile</button>
+                </form>
+
+
+                <div id="profileSummary" class="contact-info">
+                    <button id="view" class="btn">View Profile</button>
+
+                    <section class="hidden" id="hidden">
+                        <p><strong>Name:</strong> <span id="displayName"></span></p>
+                        <p><strong>Email</strong> <span id="displayEmail"></span></p>
+                        <p><strong>Bio</strong> <span id="displayBio"></span></p>
+                        <p><strong>Skills</strong> <span id="displaySkills"></span></p>
+
+                        <button id="hideBtn" class="btn hideBtn">Hide Profile</button>
+                        <button id="editBtn" class="btn editBtn">Edit Profile</button>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
